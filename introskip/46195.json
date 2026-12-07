@@ -245,6 +245,166 @@
                     "no_outro": false
                 }
             }
+        },
+        "5": {
+            "episodes": {
+                "1": {
+                    "intro": null,
+                    "outro": {
+                        "start_sec": 1829,
+                        "end_sec": 1920
+                    },
+                    "no_intro": true,
+                    "no_outro": false
+                },
+                "2": {
+                    "intro": null,
+                    "outro": {
+                        "start_sec": 1324,
+                        "end_sec": 1415
+                    },
+                    "no_intro": true,
+                    "no_outro": false
+                },
+                "3": {
+                    "intro": {
+                        "start_sec": 51,
+                        "end_sec": 141
+                    },
+                    "outro": {
+                        "start_sec": 1324,
+                        "end_sec": 1415
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "4": {
+                    "intro": {
+                        "start_sec": 59,
+                        "end_sec": 151
+                    },
+                    "outro": {
+                        "start_sec": 1414,
+                        "end_sec": 1505
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "5": {
+                    "intro": {
+                        "start_sec": 259,
+                        "end_sec": 349
+                    },
+                    "outro": {
+                        "start_sec": 1414,
+                        "end_sec": 1506
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "6": {
+                    "intro": {
+                        "start_sec": 151,
+                        "end_sec": 241
+                    },
+                    "outro": {
+                        "start_sec": 1098,
+                        "end_sec": 1189
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "7": {
+                    "intro": {
+                        "start_sec": 243,
+                        "end_sec": 297
+                    },
+                    "outro": {
+                        "start_sec": 1386,
+                        "end_sec": 1477
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "8": {
+                    "intro": {
+                        "start_sec": 78,
+                        "end_sec": 132
+                    },
+                    "outro": null,
+                    "no_intro": false,
+                    "no_outro": true
+                },
+                "9": {
+                    "intro": null,
+                    "outro": {
+                        "start_sec": 1325,
+                        "end_sec": 1416
+                    },
+                    "no_intro": true,
+                    "no_outro": false
+                },
+                "10": {
+                    "intro": {
+                        "start_sec": 233,
+                        "end_sec": 292
+                    },
+                    "outro": {
+                        "start_sec": 1324,
+                        "end_sec": 1415
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "11": {
+                    "intro": {
+                        "start_sec": 347,
+                        "end_sec": 406
+                    },
+                    "outro": {
+                        "start_sec": 1324,
+                        "end_sec": 1415
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "12": {
+                    "intro": {
+                        "start_sec": 102,
+                        "end_sec": 161
+                    },
+                    "outro": {
+                        "start_sec": 1384,
+                        "end_sec": 1475
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "13": {
+                    "intro": {
+                        "start_sec": 174,
+                        "end_sec": 233
+                    },
+                    "outro": {
+                        "start_sec": 1385,
+                        "end_sec": 1476
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "14": {
+                    "intro": {
+                        "start_sec": 142,
+                        "end_sec": 201
+                    },
+                    "outro": {
+                        "start_sec": 1475,
+                        "end_sec": 1566
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                }
+            }
         }
     }
 }
