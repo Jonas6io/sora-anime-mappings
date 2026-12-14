@@ -1,0 +1,117 @@
+{
+    "tmdb_id": "30984",
+    "seasons": {
+        "17": {
+            "episodes": {
+                "41": {
+                    "intro": {
+                        "start_sec": 88,
+                        "end_sec": 191
+                    },
+                    "outro": {
+                        "start_sec": 1353,
+                        "end_sec": 1445
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "42": {
+                    "intro": {
+                        "start_sec": 102,
+                        "end_sec": 191
+                    },
+                    "outro": {
+                        "start_sec": 1404,
+                        "end_sec": 1496
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "43": {
+                    "intro": {
+                        "start_sec": 30,
+                        "end_sec": 120
+                    },
+                    "outro": null,
+                    "no_intro": false,
+                    "no_outro": true
+                },
+                "44": {
+                    "intro": {
+                        "start_sec": 63,
+                        "end_sec": 153
+                    },
+                    "outro": null,
+                    "no_intro": false,
+                    "no_outro": true
+                },
+                "45": {
+                    "intro": null,
+                    "outro": {
+                        "start_sec": 1543,
+                        "end_sec": 1641
+                    },
+                    "no_intro": true,
+                    "no_outro": false
+                },
+                "46": {
+                    "intro": {
+                        "start_sec": 214,
+                        "end_sec": 304
+                    },
+                    "outro": {
+                        "start_sec": 1221,
+                        "end_sec": 1311
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "47": {
+                    "intro": null,
+                    "outro": {
+                        "start_sec": 1351,
+                        "end_sec": 1443
+                    },
+                    "no_intro": true,
+                    "no_outro": false
+                },
+                "48": {
+                    "intro": {
+                        "start_sec": 1084,
+                        "end_sec": 1174
+                    },
+                    "outro": {
+                        "start_sec": 1445,
+                        "end_sec": 1472
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "49": {
+                    "intro": {
+                        "start_sec": 46,
+                        "end_sec": 139
+                    },
+                    "outro": {
+                        "start_sec": 1539,
+                        "end_sec": 1631
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "50": {
+                    "intro": {
+                        "start_sec": 97,
+                        "end_sec": 187
+                    },
+                    "outro": {
+                        "start_sec": 1139,
+                        "end_sec": 1392
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                }
+            }
+        }
+    }
+}
