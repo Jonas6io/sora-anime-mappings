@@ -32,18 +32,24 @@
                         "start_sec": 30,
                         "end_sec": 120
                     },
-                    "outro": null,
+                    "outro": {
+                        "start_sec": 1033,
+                        "end_sec": 1128
+                    },
                     "no_intro": false,
-                    "no_outro": true
+                    "no_outro": false
                 },
                 "44": {
                     "intro": {
                         "start_sec": 63,
                         "end_sec": 153
                     },
-                    "outro": null,
+                    "outro": {
+                        "start_sec": 1128,
+                        "end_sec": 1227
+                    },
                     "no_intro": false,
-                    "no_outro": true
+                    "no_outro": false
                 },
                 "45": {
                     "intro": null,
