@@ -249,12 +249,15 @@
         "5": {
             "episodes": {
                 "1": {
-                    "intro": null,
-                    "outro": {
-                        "start_sec": 1829,
-                        "end_sec": 1920
+                    "intro": {
+                        "start_sec": 85,
+                        "end_sec": 175
                     },
-                    "no_intro": true,
+                    "outro": {
+                        "start_sec": 1919,
+                        "end_sec": 2010
+                    },
+                    "no_intro": false,
                     "no_outro": false
                 },
                 "2": {
