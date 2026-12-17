@@ -73,12 +73,15 @@
                     "no_outro": false
                 },
                 "47": {
-                    "intro": null,
+                    "intro": {
+                        "start_sec": 10,
+                        "end_sec": 100
+                    },
                     "outro": {
                         "start_sec": 1351,
                         "end_sec": 1443
                     },
-                    "no_intro": true,
+                    "no_intro": false,
                     "no_outro": false
                 },
                 "48": {
