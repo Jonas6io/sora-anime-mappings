@@ -148,6 +148,151 @@
                     "no_outro": false
                 }
             }
+        },
+        "5": {
+            "episodes": {
+                "1": {
+                    "intro": {
+                        "start_sec": 92,
+                        "end_sec": 145
+                    },
+                    "outro": {
+                        "start_sec": 1485,
+                        "end_sec": 1574
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "2": {
+                    "intro": {
+                        "start_sec": 75,
+                        "end_sec": 129
+                    },
+                    "outro": {
+                        "start_sec": 1544,
+                        "end_sec": 1628
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "3": {
+                    "intro": {
+                        "start_sec": 137,
+                        "end_sec": 191
+                    },
+                    "outro": {
+                        "start_sec": 1490,
+                        "end_sec": 1576
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "4": {
+                    "intro": {
+                        "start_sec": 141,
+                        "end_sec": 194
+                    },
+                    "outro": {
+                        "start_sec": 1479,
+                        "end_sec": 1566
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "5": {
+                    "intro": {
+                        "start_sec": 123,
+                        "end_sec": 177
+                    },
+                    "outro": {
+                        "start_sec": 1480,
+                        "end_sec": 1568
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "6": {
+                    "intro": {
+                        "start_sec": 167,
+                        "end_sec": 221
+                    },
+                    "outro": {
+                        "start_sec": 1487,
+                        "end_sec": 1568
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "7": {
+                    "intro": {
+                        "start_sec": 63,
+                        "end_sec": 117
+                    },
+                    "outro": {
+                        "start_sec": 1493,
+                        "end_sec": 1578
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "8": {
+                    "intro": {
+                        "start_sec": 187,
+                        "end_sec": 241
+                    },
+                    "outro": {
+                        "start_sec": 1480,
+                        "end_sec": 1564
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "9": {
+                    "intro": {
+                        "start_sec": 105,
+                        "end_sec": 159
+                    },
+                    "outro": {
+                        "start_sec": 1495,
+                        "end_sec": 1580
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "10": {
+                    "intro": {
+                        "start_sec": 90,
+                        "end_sec": 144
+                    },
+                    "outro": {
+                        "start_sec": 1489,
+                        "end_sec": 1574
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                },
+                "11": {
+                    "intro": null,
+                    "outro": {
+                        "start_sec": 1483,
+                        "end_sec": 1566
+                    },
+                    "no_intro": true,
+                    "no_outro": false
+                },
+                "12": {
+                    "intro": {
+                        "start_sec": 76,
+                        "end_sec": 130
+                    },
+                    "outro": {
+                        "start_sec": 1492,
+                        "end_sec": 1578
+                    },
+                    "no_intro": false,
+                    "no_outro": false
+                }
+            }
         }
     }
 }
