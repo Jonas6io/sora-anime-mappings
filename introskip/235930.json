@@ -76,21 +76,27 @@
                     "no_outro": false
                 },
                 "7": {
-                    "intro": null,
+                    "intro": {
+                        "start_sec": 340,
+                        "end_sec": 369
+                    },
                     "outro": {
                         "start_sec": 2025,
                         "end_sec": 2228
                     },
-                    "no_intro": true,
+                    "no_intro": false,
                     "no_outro": false
                 },
                 "8": {
-                    "intro": null,
+                    "intro": {
+                        "start_sec": 60,
+                        "end_sec": 143
+                    },
                     "outro": {
                         "start_sec": 1855,
                         "end_sec": 2054
                     },
-                    "no_intro": true,
+                    "no_intro": false,
                     "no_outro": false
                 }
             }
